@@ -1,6 +1,9 @@
 # Three-Tier Web App on Azure Kubernetes Service (AKS)
 
-![CI/CD](https://github.com/YanisRamy/THREE-TIER-AKS-DEVOPS/actions/workflows/ci-cd.yml/badge.svg)
+> **Archived in December 2026.** This early project is kept as a record. Its successor is
+> [azure-gitops-platform](https://github.com/YanisRamy/azure-gitops-platform), and my recent work is on
+> [my profile](https://github.com/YanisRamy).
+
 ![Terraform](https://img.shields.io/badge/IaC-Terraform-7B42BC)
 ![Kubernetes](https://img.shields.io/badge/Orchestration-Kubernetes-326CE5)
 ![Azure](https://img.shields.io/badge/Cloud-Azure-0078D4)
