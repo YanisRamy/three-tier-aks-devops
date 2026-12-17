@@ -16,3 +16,4 @@ frontend/build/
 
 # Docker
 *.log
+*.tfvars
